@@ -1,0 +1,22 @@
+# NAME: GoogleTranslate
+# DESCRIPTION: 谷歌翻译独立分流规则
+# BEHAVIOR: classical
+# UPDATED: 2026-12-30
+# TOTAL: 10
+
+payload:
+  # 谷歌翻译网页版
+  - DOMAIN-SUFFIX,translate.google.com
+  - DOMAIN-SUFFIX,translate.google.cn
+  - DOMAIN-SUFFIX,translate.google.com.hk
+  - DOMAIN-SUFFIX,translate.google.co.jp
+
+  # 谷歌翻译 API
+  - DOMAIN-SUFFIX,translate.googleapis.com
+  - DOMAIN-SUFFIX,translate.googleapis.cn
+  - DOMAIN-SUFFIX,translate-pa.googleapis.com
+  - DOMAIN-SUFFIX,translation.googleapis.com
+
+  # 网页翻译及内容代理
+  - DOMAIN-SUFFIX,translate.googleusercontent.com
+  - DOMAIN-SUFFIX,translate.goog
